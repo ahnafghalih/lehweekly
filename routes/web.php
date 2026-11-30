@@ -3,6 +3,8 @@
 
 use App\Http\Controllers\BeritaController;
 use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\MahasiswaController;
+use App\Models\Berita;
 
 // HOME
 Route::get('/', function () {
@@ -34,5 +36,8 @@ Route::get('/berita/{slug}', [BeritaController::class, 'tampilberitatunggal'])
 Route::get('/kontak', function () {
     return view('kontak', [
         'title' => 'contact'
+
     ]);
 });
+Route::get('/datamahasiswa', [MahasiswaController::class, 'index']);
+Route::get('/mahasiswa/create', [MahasiswaController::class, 'create']);
