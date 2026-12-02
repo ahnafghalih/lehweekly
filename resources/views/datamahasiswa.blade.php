@@ -8,9 +8,15 @@
 
             <h3 class="text-center">Data Mahasiswa</h3>
 
-            <a href="/mahasiswa/create" class="btn btn-success mt-4">
+            <a href="/tambahmahasiswa" class="btn btn-success mt-4">
                 Tambah +
             </a>
+            @if ( session('success'))
+            <div class="alert alert-success" role="alert">
+                    {{ session (success) }}
+                </div>
+                
+            @endif
 
             <table class="table table-bordered mt-3">
                 <thead>
